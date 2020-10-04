@@ -1,4 +1,4 @@
-# Welcome to the nepUNO wiki!
+# nepUNO wiki!
 
 
 ![foto Prototipo](https://user-images.githubusercontent.com/31018768/94603902-30faeb80-0297-11eb-9175-02cdedcc1903.jpg)
