@@ -1,7 +1,7 @@
 # nepUNO wiki!
 
+![EP4CGX15 copia](https://github.com/neptunoplus/Binaries/assets/31018768/66f2f32b-2a5d-4421-80ad-bb27217acb90)
 
-![foto Prototipo](https://user-images.githubusercontent.com/31018768/94603902-30faeb80-0297-11eb-9175-02cdedcc1903.jpg)
 
 Características de la FPGA
 --------------------------------
